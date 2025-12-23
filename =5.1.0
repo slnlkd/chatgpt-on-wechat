@@ -1,0 +1,94 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting openai==0.27.8
+  Using cached openai-0.27.8-py3-none-any.whl.metadata (13 kB)
+Collecting PyQRCode==1.2.1
+  Using cached PyQRCode-1.2.1.zip (41 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting qrcode==7.4.2
+  Using cached qrcode-7.4.2-py3-none-any.whl.metadata (17 kB)
+Collecting chardet
+  Using cached chardet-5.2.0-py3-none-any.whl.metadata (3.4 kB)
+Collecting Pillow
+  Using cached pillow-12.0.0-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Collecting pre-commit
+  Using cached pre_commit-4.5.1-py2.py3-none-any.whl.metadata (1.2 kB)
+Requirement already satisfied: requests>=2.20 in c:\users\lkd\appdata\roaming\python\python313\site-packages (from openai==0.27.8) (2.32.5)
+Requirement already satisfied: tqdm in c:\python313\lib\site-packages (from openai==0.27.8) (4.67.1)
+Collecting aiohttp (from openai==0.27.8)
+  Downloading aiohttp-3.13.2-cp313-cp313-win_amd64.whl.metadata (8.4 kB)
+Requirement already satisfied: typing-extensions in c:\python313\lib\site-packages (from qrcode==7.4.2) (4.15.0)
+Collecting pypng (from qrcode==7.4.2)
+  Downloading pypng-0.20220715.0-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: colorama in c:\python313\lib\site-packages (from qrcode==7.4.2) (0.4.6)
+Collecting cfgv>=2.0.0 (from pre-commit)
+  Downloading cfgv-3.5.0-py2.py3-none-any.whl.metadata (8.9 kB)
+Collecting identify>=1.0.0 (from pre-commit)
+  Downloading identify-2.6.15-py2.py3-none-any.whl.metadata (4.4 kB)
+Collecting nodeenv>=0.11.1 (from pre-commit)
+  Downloading nodeenv-1.10.0-py2.py3-none-any.whl.metadata (24 kB)
+Collecting pyyaml>=5.1 (from pre-commit)
+  Downloading pyyaml-6.0.3-cp313-cp313-win_amd64.whl.metadata (2.4 kB)
+Collecting virtualenv>=20.10.0 (from pre-commit)
+  Downloading virtualenv-20.35.4-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in c:\users\lkd\appdata\roaming\python\python313\site-packages (from requests>=2.20->openai==0.27.8) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\python313\lib\site-packages (from requests>=2.20->openai==0.27.8) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\lkd\appdata\roaming\python\python313\site-packages (from requests>=2.20->openai==0.27.8) (2.5.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\python313\lib\site-packages (from requests>=2.20->openai==0.27.8) (2025.11.12)
+Collecting distlib<1,>=0.3.7 (from virtualenv>=20.10.0->pre-commit)
+  Downloading distlib-0.4.0-py2.py3-none-any.whl.metadata (5.2 kB)
+Collecting filelock<4,>=3.12.2 (from virtualenv>=20.10.0->pre-commit)
+  Downloading filelock-3.20.1-py3-none-any.whl.metadata (2.1 kB)
+Collecting platformdirs<5,>=3.9.1 (from virtualenv>=20.10.0->pre-commit)
+  Downloading platformdirs-4.5.1-py3-none-any.whl.metadata (12 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp->openai==0.27.8)
+  Downloading aiohappyeyeballs-2.6.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp->openai==0.27.8)
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp->openai==0.27.8)
+  Downloading attrs-25.4.0-py3-none-any.whl.metadata (10 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp->openai==0.27.8)
+  Downloading frozenlist-1.8.0-cp313-cp313-win_amd64.whl.metadata (21 kB)
+Collecting multidict<7.0,>=4.5 (from aiohttp->openai==0.27.8)
+  Downloading multidict-6.7.0-cp313-cp313-win_amd64.whl.metadata (5.5 kB)
+Collecting propcache>=0.2.0 (from aiohttp->openai==0.27.8)
+  Downloading propcache-0.4.1-cp313-cp313-win_amd64.whl.metadata (14 kB)
+Collecting yarl<2.0,>=1.17.0 (from aiohttp->openai==0.27.8)
+  Downloading yarl-1.22.0-cp313-cp313-win_amd64.whl.metadata (77 kB)
+Downloading openai-0.27.8-py3-none-any.whl (73 kB)
+Downloading qrcode-7.4.2-py3-none-any.whl (46 kB)
+Downloading chardet-5.2.0-py3-none-any.whl (199 kB)
+Downloading pillow-12.0.0-cp313-cp313-win_amd64.whl (7.0 MB)
+   ---------------------------------------- 7.0/7.0 MB 16.5 MB/s  0:00:00
+Downloading pre_commit-4.5.1-py2.py3-none-any.whl (226 kB)
+Downloading cfgv-3.5.0-py2.py3-none-any.whl (7.4 kB)
+Downloading identify-2.6.15-py2.py3-none-any.whl (99 kB)
+Downloading nodeenv-1.10.0-py2.py3-none-any.whl (23 kB)
+Downloading pyyaml-6.0.3-cp313-cp313-win_amd64.whl (154 kB)
+Downloading virtualenv-20.35.4-py3-none-any.whl (6.0 MB)
+   ---------------------------------------- 6.0/6.0 MB 16.1 MB/s  0:00:00
+Downloading distlib-0.4.0-py2.py3-none-any.whl (469 kB)
+Downloading filelock-3.20.1-py3-none-any.whl (16 kB)
+Downloading platformdirs-4.5.1-py3-none-any.whl (18 kB)
+Downloading aiohttp-3.13.2-cp313-cp313-win_amd64.whl (452 kB)
+Downloading multidict-6.7.0-cp313-cp313-win_amd64.whl (45 kB)
+Downloading yarl-1.22.0-cp313-cp313-win_amd64.whl (86 kB)
+Downloading aiohappyeyeballs-2.6.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading attrs-25.4.0-py3-none-any.whl (67 kB)
+Downloading frozenlist-1.8.0-cp313-cp313-win_amd64.whl (43 kB)
+Downloading propcache-0.4.1-cp313-cp313-win_amd64.whl (40 kB)
+Downloading pypng-0.20220715.0-py3-none-any.whl (58 kB)
+Building wheels for collected packages: PyQRCode
+  Building wheel for PyQRCode (pyproject.toml): started
+  Building wheel for PyQRCode (pyproject.toml): finished with status 'done'
+  Created wheel for PyQRCode: filename=pyqrcode-1.2.1-py3-none-any.whl size=36278 sha256=94606da4a2b2ca6bf2cb4dc25d94635d05da60d3340128c6aed5930fa3ad7db0
+  Stored in directory: c:\users\lkd\appdata\local\pip\cache\wheels\cf\48\19\6be8e2ccebe999407bd355a8a22eddf84cb4b78b2a5c1b6a79
+Successfully built PyQRCode
+Installing collected packages: PyQRCode, pypng, distlib, qrcode, pyyaml, propcache, platformdirs, Pillow, nodeenv, multidict, identify, frozenlist, filelock, chardet, cfgv, attrs, aiohappyeyeballs, yarl, virtualenv, aiosignal, pre-commit, aiohttp, openai
+
+Successfully installed Pillow-12.0.0 PyQRCode-1.2.1 aiohappyeyeballs-2.6.1 aiohttp-3.13.2 aiosignal-1.4.0 attrs-25.4.0 cfgv-3.5.0 chardet-5.2.0 distlib-0.4.0 filelock-3.20.1 frozenlist-1.8.0 identify-2.6.15 multidict-6.7.0 nodeenv-1.10.0 openai-0.27.8 platformdirs-4.5.1 pre-commit-4.5.1 propcache-0.4.1 pypng-0.20220715.0 pyyaml-6.0.3 qrcode-7.4.2 virtualenv-20.35.4 yarl-1.22.0
